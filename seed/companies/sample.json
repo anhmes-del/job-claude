@@ -1,0 +1,11 @@
+[
+  {"name": "Goldwind", "kind": "oem", "country": "CN", "website": "https://www.goldwind.com", "description": "Chinese wind turbine OEM with significant Vietnam onshore footprint."},
+  {"name": "Vestas", "kind": "oem", "country": "DK", "website": "https://www.vestas.com", "description": "Danish wind turbine OEM."},
+  {"name": "GE Vernova", "kind": "oem", "country": "US", "website": "https://www.gevernova.com", "description": "Wind turbine and grid OEM."},
+  {"name": "Siemens Gamesa", "kind": "oem", "country": "ES", "website": "https://www.siemensgamesa.com", "description": "Wind turbine OEM (Siemens Energy group)."},
+  {"name": "TruongThanh Wind Power", "kind": "developer", "country": "VN", "website": "", "description": "Vietnam onshore wind developer."},
+  {"name": "B.Grimm Power", "kind": "developer", "country": "TH", "website": "https://www.bgrimmpower.com", "description": "Thai IPP across wind, solar, gas."},
+  {"name": "ACEN", "kind": "developer", "country": "PH", "website": "https://www.acenrenewables.com", "description": "Philippine renewables developer."},
+  {"name": "TPC Wind", "kind": "developer", "country": "TW", "website": "", "description": "Taiwan onshore wind operator."},
+  {"name": "Tilt Renewables", "kind": "developer", "country": "AU", "website": "https://www.tiltrenewables.com", "description": "Australian renewables developer."}
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "source": "seed",
+    "external_id": "seed-1",
+    "title": "Site Manager — 200MW Onshore Wind",
+    "company_name": "TruongThanh Wind Power",
+    "country": "VN",
+    "location": "Gia Lai",
+    "role_family": "site manager",
+    "seniority": "senior",
+    "contract_type": "permanent",
+    "remote": false,
+    "salary_min": 4500,
+    "salary_max": 6500,
+    "salary_currency": "USD",
+    "salary_period": "month",
+    "description": "Lead a 200MW onshore wind project from civil works through to COD. Manage EPC contractor, OEM (Goldwind/GE), and consultants. Drive QAQC, HSE, foundation acceptance, anchor-bolt risk, COD recovery and board reporting.",
+    "requirements": [
+      "10+ years EPC site management on utility-scale wind",
+      "Proven OEM dispute and claim resolution",
+      "Anchor bolt and foundation acceptance experience",
+      "COD recovery and executive reporting"
+    ],
+    "responsibilities": [
+      "Own COD",
+      "Lead QAQC and HSE",
+      "Coordinate OEM, EPC, consultants",
+      "Report weekly to the board"
+    ],
+    "keywords": ["wind", "EPC", "site manager", "QAQC", "HSE", "OEM", "foundation", "anchor bolt", "COD", "board"]
+  },
+  {
+    "source": "seed",
+    "external_id": "seed-2",
+    "title": "Construction Manager — Wind & Solar",
+    "company_name": "B.Grimm Power",
+    "country": "TH",
+    "location": "Bangkok / project sites",
+    "role_family": "construction manager",
+    "seniority": "senior",
+    "contract_type": "permanent",
+    "remote": false,
+    "salary_min": 5500,
+    "salary_max": 8000,
+    "salary_currency": "USD",
+    "salary_period": "month",
+    "description": "Construction manager for wind and solar EPC across Thailand. Drive foundation, tower erection, commissioning. OEM coordination with Vestas/SGRE/GE. Stakeholder management across government and communities.",
+    "requirements": [
+      "Wind or solar EPC construction management",
+      "Foundation and tower erection oversight",
+      "OEM coordination",
+      "Commissioning"
+    ],
+    "responsibilities": [
+      "Lead site construction",
+      "Drive QAQC and HSE",
+      "Coordinate OEM and contractors"
+    ],
+    "keywords": ["wind", "solar", "construction manager", "EPC", "foundation", "tower erection", "commissioning"]
+  },
+  {
+    "source": "seed",
+    "external_id": "seed-3",
+    "title": "Owner Engineer — Offshore Wind",
+    "company_name": "ACEN",
+    "country": "PH",
+    "location": "Manila / Pangasinan",
+    "role_family": "owner engineer",
+    "seniority": "senior",
+    "contract_type": "permanent",
+    "remote": false,
+    "salary_min": 4200,
+    "salary_max": 6500,
+    "salary_currency": "USD",
+    "salary_period": "month",
+    "description": "Owner engineer supporting offshore wind project execution. Defend the owner against unjustified claims. Run independent QAQC and HSE assurance. Stakeholder management with OEM, EPC, government.",
+    "requirements": [
+      "Owner engineering on wind",
+      "Claim management",
+      "QAQC assurance",
+      "Stakeholder management"
+    ],
+    "responsibilities": [
+      "Independent QAQC and HSE",
+      "Claim and dispute resolution",
+      "Owner-side reporting"
+    ],
+    "keywords": ["owner engineer", "wind", "offshore", "claim", "QAQC", "stakeholder"]
+  },
+  {
+    "source": "seed",
+    "external_id": "seed-4",
+    "title": "Commissioning Manager — Onshore Wind",
+    "company_name": "TPC Wind",
+    "country": "TW",
+    "location": "Taichung",
+    "role_family": "commissioning manager",
+    "seniority": "senior",
+    "contract_type": "permanent",
+    "remote": false,
+    "salary_min": 6500,
+    "salary_max": 9500,
+    "salary_currency": "USD",
+    "salary_period": "month",
+    "description": "Commissioning manager for an onshore wind farm. Drive grid-code compliance, OEM commissioning, hot commissioning, performance test, COD.",
+    "requirements": [
+      "Wind commissioning",
+      "Grid connection and code compliance",
+      "OEM commissioning protocols",
+      "Performance test and COD"
+    ],
+    "responsibilities": [
+      "Lead commissioning team",
+      "Drive grid connection",
+      "Achieve COD"
+    ],
+    "keywords": ["commissioning", "wind", "grid", "COD", "performance test"]
+  },
+  {
+    "source": "seed",
+    "external_id": "seed-5",
+    "title": "QAQC Manager — Wind EPC",
+    "company_name": "Tilt Renewables",
+    "country": "AU",
+    "location": "Melbourne / project sites",
+    "role_family": "qaqc manager",
+    "seniority": "senior",
+    "contract_type": "permanent",
+    "remote": false,
+    "salary_min": 9000,
+    "salary_max": 13000,
+    "salary_currency": "USD",
+    "salary_period": "month",
+    "description": "QAQC manager for utility-scale onshore wind in Australia. Foundation, tower, anchor bolt, cable QAQC. Independent acceptance regime.",
+    "requirements": [
+      "Wind QAQC management",
+      "Foundation and anchor bolt acceptance",
+      "ITP and acceptance regime",
+      "Independent testing"
+    ],
+    "responsibilities": [
+      "Run QAQC programme",
+      "Approve acceptance dossiers",
+      "Drive non-conformance closure"
+    ],
+    "keywords": ["QAQC", "wind", "foundation", "anchor bolt", "ITP", "acceptance"]
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "title": "Foundation quality crisis — Goldwind concrete dispute",
+    "project": "Onshore wind farm — Vietnam",
+    "role": "Site Manager",
+    "tags": ["foundation", "QAQC", "OEM", "Goldwind", "claim", "evidence"],
+    "raw_text": "Goldwind challenged the concrete quality on multiple turbine foundations after rain infiltration during pouring. The OEM proposed a repair scope of approximately 2 billion VND. Independent ultrasonic pulse velocity (UT) testing returned acceptable readings. Schmidt-hammer rebound values were also acceptable. As Site Manager I pushed an evidence-first acceptance case: I commissioned non-destructive testing on every disputed foundation, audited the pour records and rain-infiltration windows, walked the OEM through the test data on site, chaired a joint engineering review with the consultant, and assembled a single acceptance dossier. All disputed foundations were accepted on evidence and the ~2 billion VND repair scope was avoided. COD plan preserved."
+  },
+  {
+    "title": "Anchor bolt investigation — QIS elastic modulus ~160 GPa",
+    "project": "Onshore wind farm — Vietnam",
+    "role": "Site Manager",
+    "tags": ["anchor bolt", "elastic modulus", "elongation", "OEM", "tower"],
+    "raw_text": "An anchor bolt batch returned a QIS elastic modulus of about 160 GPa. Re-checks under controlled conditions showed 24 of 200 bolts exceeded the allowable elongation. I coordinated the OEM, the EPC contractor and the independent consultant in a joint technical workshop, mapped each bolt by foundation, and defended a bolt-first remediation strategy: replace only the 24 outliers rather than a blanket replacement push from the OEM. Targeted replacement was approved. Tower erection resumed inside the recovery window and the project avoided an unjustified blanket-replacement scope."
+  },
+  {
+    "title": "Contractor advance claim — preventing site abandonment",
+    "project": "Onshore wind farm — Vietnam",
+    "role": "Site Manager",
+    "tags": ["claim", "contractor", "exposure", "negotiation"],
+    "raw_text": "The civil contractor requested an extra advance of approximately 1 billion VND with a credible risk of site abandonment if rejected. I built a cash-flow exposure model against contracted milestones, separated legitimate cost pressure from speculative claim, drafted a structured counter-offer with milestone-linked release, and chaired the contractor escalation alongside commercial and legal counterparts. The contractor accepted the milestone-linked structure. Abandonment risk was removed and exposure was contained inside the project contingency."
+  },
+  {
+    "title": "Land acquisition and protected forest road access",
+    "project": "Onshore wind farm — Vietnam",
+    "role": "Site Manager",
+    "tags": ["land", "government", "stakeholder", "compensation"],
+    "raw_text": "Site access required a road across a protected-forest area. I led compensation negotiation with affected households and coordinated with provincial government and forest-management stakeholders. Permits were issued and the road was constructed inside the planned window. No lost time was attributable to land or access."
+  },
+  {
+    "title": "Schedule and COD pressure — delay recovery and board reporting",
+    "project": "Onshore wind farm — Vietnam",
+    "role": "Site Manager",
+    "tags": ["COD", "schedule", "recovery", "board reporting", "executive"],
+    "raw_text": "Cumulative slippage on civil works and tower erection threatened the contractual COD by several weeks. I rebuilt the critical path around tower-erection float, added shift work on foundation curing, ran daily look-ahead meetings with each lead, escalated contractor non-performance with structured letters, and owned a single weekly board report with risk colours and committed dates. Recovered the slippage and met the contractual COD inside the agreed risk envelope."
+  },
+  {
+    "title": "Stakeholder management — government, communities, OEM, EPC, consultants, executives",
+    "project": "Onshore wind farm — Vietnam",
+    "role": "Site Manager",
+    "tags": ["stakeholder", "government", "community", "OEM", "EPC", "consultants", "executive"],
+    "raw_text": "The site simultaneously required management of provincial and commune-level government, neighbouring communities, the wind turbine OEM, the EPC contractor, three engineering consultants and the project executive sponsor. I held a weekly cross-stakeholder cadence, maintained a single issue log per stakeholder, and pre-cleared decisions with the executive sponsor before formal escalation. All stakeholders accepted the project's evidence-first acceptance regime."
+  },
+  {
+    "title": "Site technical management — foundation, tower, QAQC, HSE, cable, tilted pole correction",
+    "project": "Onshore wind farm — Vietnam",
+    "role": "Site Manager",
+    "tags": ["foundation", "tower erection", "QAQC", "HSE", "cable", "tilt"],
+    "raw_text": "End-to-end site technical management across foundation works, tower erection, QAQC, HSE, cable risk and tilted-pole correction. I owned the QAQC acceptance regime (UT, Schmidt hammer, anchor bolt elongation re-checks), drove HSE compliance with zero recordable incidents in the reporting period, identified cable damage risks before energisation and led a tilted-pole verticality correction without programme impact."
+  }
+]
